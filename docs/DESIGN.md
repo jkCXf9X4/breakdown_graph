@@ -7,7 +7,7 @@ invariants the implementation relies on.
 ## 1. Originating problem
 
 The motivating case is a layered project breakdown:
-intent → claims → argument → evidence → manuscript → verification → operation,
+intent → claims → evidence → argument → verification → manuscript → operation,
 plus a work layer of investigations, selected improvements, and implemented
 changes. The case argues that credibility belongs to the chain that produces a
 result, not to a single model, and that a handover loss is neither repaired nor
